@@ -1,0 +1,5 @@
+CREATE TABLE test_table (
+    id INTEGER PRIMARY KEY,
+    message TEXT,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
